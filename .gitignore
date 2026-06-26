@@ -1,0 +1,7 @@
+$ Build output
+build/
+mzshell
+
+# Editor/OS files
+*.swp
+.DS_Store
